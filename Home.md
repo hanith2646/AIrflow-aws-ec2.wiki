@@ -1,80 +1,42 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Wiki Page</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 20px;
-            padding: 0;
-        }
-        header {
-            background-color: #f4f4f4;
-            padding: 10px 0;
-            text-align: center;
-            border-bottom: 1px solid #ddd;
-        }
-        h1, h2, h3 {
-            color: #333;
-        }
-        p {
-            margin: 0 0 10px;
-        }
-        a {
-            color: #007bff;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        footer {
-            background-color: #f4f4f4;
-            padding: 10px 0;
-            text-align: center;
-            border-top: 1px solid #ddd;
-            margin-top: 20px;
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>Welcome to My GitHub Wiki</h1>
-    </header>
-    <div class="container">
-        <h2>Introduction</h2>
-        <p>This is a basic HTML page for a GitHub Wiki. You can use HTML tags to format your content as needed.</p>
-        
-        <h2>Links</h2>
-        <p>Check out <a href="https://github.com">GitHub</a> for more information.</p>
+# Project Introduction: Weather Data Pipeline with Airflow and S3
+### Overview
+This project aims to build a robust data pipeline that integrates the OpenWeather API with Apache Airflow and AWS S3 buckets. The pipeline will fetch weather data from the OpenWeather API, process it, and store it in AWS S3 buckets for further analysis and visualization.
+### Components
 
-        <h2>Lists</h2>
-        <ul>
-            <li>Item 1</li>
-            <li>Item 2</li>
-            <li>Item 3</li>
-        </ul>
+1. **OpenWeather API**: Provides real-time weather data, including temperature, humidity, and weather conditions. The API allows you to fetch data for various locations globally, making it a valuable resource for weather-related applications and analyses.
 
-        <h2>Code Example</h2>
-        <pre><code>
-function helloWorld() {
-    console.log("Hello, world!");
-}
-        </code></pre>
+2. **Apache Airflow**: A powerful workflow automation tool used to orchestrate and schedule tasks. In this project, Airflow will manage the ETL (Extract, Transform, Load) process, ensuring that data is regularly fetched from the OpenWeather API, processed, and uploaded to S3.
 
-        <h2>Images</h2>
-        <img src="https://via.placeholder.com/400x200" alt="Placeholder Image">
+3. **AWS S3 Buckets**: Amazon Simple Storage Service (S3) will be used to store the fetched weather data. S3 provides scalable, secure, and durable storage, making it ideal for handling large volumes of data and enabling easy retrieval for analysis.
 
-        <footer>
-            <p>&copy; 2024 My GitHub Wiki</p>
-        </footer>
-    </div>
-</body>
-</html>
+<img width="1120" height="600" src="https://github.com/hanith2646/AIrflow-aws-ec2/blob/main/Presentation1.jpg">
+
+### Objectives
+
+- **Automate Weather Data Collection**: Using Apache Airflow, automate the process of fetching weather data from the OpenWeather API at regular intervals. This ensures that the data is always up-to-date without manual intervention.
+
+- **Data Processing**: Process the raw data retrieved from the OpenWeather API to extract relevant information, clean it, and prepare it for storage. This may include aggregating data, handling missing values, and formatting it according to the project’s needs.
+
+- **Data Storage**: Store the processed weather data in AWS S3 buckets. S3 will serve as the central repository for the data, providing high availability and durability.
+
+- **Scalability and Monitoring**: Leverage Airflow’s capabilities to monitor the data pipeline, manage task dependencies, and handle errors. Ensure that the pipeline can scale as the volume of data grows.
+
+
+### Benefits
+
+- **Real-time Weather Insights**: With automated data collection, users can access up-to-date weather information, enabling timely decision-making and analysis.
+
+- **Scalable Storage**: AWS S3 provides a scalable solution to store large volumes of weather data, ensuring that data is preserved securely and can be accessed easily when needed.
+
+- **Efficient Data Management**: Apache Airflow simplifies workflow management, allowing for complex ETL processes to be defined, executed, and monitored effectively.
+### Use Cases
+
+- **Weather Analysis**: Analyze historical weather data to identify trends and patterns. This can be useful for research, forecasting, and various applications in sectors such as agriculture, transportation, and tourism.
+
+- **Data Visualization**: Utilize the stored data to create visualizations and dashboards, providing actionable insights based on weather trends and conditions.
+
+- **Integration with Other Systems**: The data stored in S3 can be integrated with other systems for further processing, such as machine learning models, analytical tools, or reporting systems.
+
+### Conclusion
+
+By integrating the OpenWeather API with Apache Airflow and AWS S3, this project aims to create a seamless, automated pipeline for collecting, processing, and storing weather data. This setup not only streamlines data management but also provides a scalable and efficient solution for handling weather-related information.
